@@ -1,0 +1,76 @@
+body {
+    font-family: sans-serif;
+}
+header a{
+    text-decoration: none;
+    border-radius: 7px;
+    border:2px solid darkblue;
+    background-color: darkblue;
+    padding: 5px;
+    color: white;
+}
+header b {
+    color: rgb(18, 18, 171);
+
+}
+
+.w {
+    border:1px solid lightblue;
+    border-radius: 10px;
+}
+.q{
+    background-color:lightblue;
+    color: darkblue;
+    text-align:center;
+    font-weight: normal;
+}
+footer{
+    background-color: NavajoWhite;
+}
+footer p{
+    background-color: white;
+}
+.hy{
+    color: black;
+    background-color: white;
+    padding-left:10px
+}
+.a {
+    border: 2px solid darkblue(5, 5, 110);
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 3px;
+    margin: 10px;
+}
+nav{
+    margin:15px
+}
+ .g{
+    border: 2px solid rgb(5, 5, 110);
+    text-decoration: none;
+    border-radius: 10px;
+    padding: 3px;
+    background-color: aliceblue;
+    color: darkblue;
+    margin:10px;
+}
+.u {
+    background-color: lightgreen;
+      padding: 10px;
+}
+.l{
+    padding: 10px;
+}
+.s {
+    text-align: left;
+    color: blue;
+}
+.class{
+    text-decoration: none;
+    border:3px solid darkblue;
+    padding: 5px
+}
+.r {
+    text-align: left;
+    color: blue;
+}
